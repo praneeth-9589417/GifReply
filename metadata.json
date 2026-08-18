@@ -1,0 +1,8 @@
+{
+  "name": "GifReply",
+  "description": "Intelligent GIF reaction chatbot that crafts the perfect reaction GIF for any sentence or situation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
